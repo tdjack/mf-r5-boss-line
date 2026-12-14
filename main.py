@@ -20,6 +20,8 @@ def compose(moment: dict[str, str]) -> str:
     if not 1 <= len(text) <= 200:
         raise ValueError(f"line length {len(text)} out of range")
     # Coordinator revision: exact moment in, sting last, nothing after it.
+    # The ask stays in quotes so it reads as the boss's own words.
+    assert "'quick question'" in text
     assert "Friday 11:47 p.m." in text
     assert text.endswith("paid to be awake.")
     return text
